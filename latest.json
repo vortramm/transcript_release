@@ -1,10 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "1.9.9",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/vortramm/transcript_release@7e34090bbebd52973d091361ba59a67909a333bf/TranscriptRecorder-arm64.apk",
+  "versionCode": 21,
+  "versionName": "1.10.1",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/vortramm/transcript_release@e1d2b3c990b1e5be5d6ae6a513c73684f3ea17c5/TranscriptRecorder-arm64.apk",
   "apkUrls": {
-    "arm64-v8a": "https://cdn.jsdelivr.net/gh/vortramm/transcript_release@7e34090bbebd52973d091361ba59a67909a333bf/TranscriptRecorder-arm64.apk",
-    "armeabi-v7a": "https://cdn.jsdelivr.net/gh/vortramm/transcript_release@7e34090bbebd52973d091361ba59a67909a333bf/TranscriptRecorder-armv7.apk"
+    "arm64-v8a": "https://cdn.jsdelivr.net/gh/vortramm/transcript_release@e1d2b3c990b1e5be5d6ae6a513c73684f3ea17c5/TranscriptRecorder-arm64.apk",
+    "armeabi-v7a": "https://cdn.jsdelivr.net/gh/vortramm/transcript_release@e1d2b3c990b1e5be5d6ae6a513c73684f3ea17c5/TranscriptRecorder-armv7.apk"
   },
-  "notes": "기능 개선과 오류 수정"
+  "notes": "기능 추가와 오류 수정"
 }
